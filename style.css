@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: url('heart-bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+    text-align: center;
+}
+
+
+.container {
+    padding: 60px 20px;
+}
+
+h1 {
+    font-size: 42px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    max-width: 600px;
+    margin: 30px auto;
+}
+
+.buttons a {
+    padding: 12px 20px;
+    background: white;
+    color: #ff4e8a;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    display: block;
+}
+
+.buttons a:hover {
+    background: #ffe6ef;
+}
+
+/* Last row center alignment */
+.buttons a:nth-child(7) {
+    grid-column: 1 / 2;
+}
+
+.buttons a:nth-child(8) {
+    grid-column: 3 / 4;
+}
+
+
+.message {
+    margin-top: 30px;
+    font-size: 20px;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+.back {
+    margin-top: 30px;
+    display: inline-block;
+    color: white;
+    text-decoration: underline;
+}
+
+footer {
+    margin-top: 80px;
+    padding-bottom: 20px;
+    font-size: 14px;
+}
+
+/* Day-wise Backgrounds */
+
+.rose-bg {
+    background: url('rose.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+
+.propose-bg {
+    background: url('propose.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+.choco-bg {
+    background: url('chocolate.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+
+.teddy-bg {
+    background: url('teddy.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+.promise-bg {
+     background: url('promise.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+.hug-bg {
+    background: url('hug.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+.kiss-bg {
+    background: url('kiss.jpg') no-repeat center center fixed;
+    background-size: cover;;
+}
+
+.valentine-bg {
+    background: url('valentine.jpg') no-repeat center center fixed;
+    background-size: cover;;
+}
